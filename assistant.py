@@ -8,7 +8,7 @@ def input_error(func):
         except KeyError:
             return "Contact not found."
         except ValueError:
-            return "Give me name and phone please."
+            return "Phone must have exactly 10 digits."
         except IndexError:
             return "Give me name and phone please."
     return inner
